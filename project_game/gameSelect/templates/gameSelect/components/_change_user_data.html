@@ -1,0 +1,32 @@
+<!-- Кнопка-триггер модального окна -->
+
+
+<button type="button" class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#changeUserData">
+    Изменить профиль
+</button>
+
+<!-- Модальное окно -->
+<div class="modal fade" id="changeUserData" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content bg-dark text-light">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Изменить данные профиля</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <form action="{% url 'change_profile' %}" method="post" enctype="multipart/form-data">
+                    {% csrf_token %}
+                    {{ user_form.as_p }}
+                    {{ profile_form.as_p }}
+                <button type="submit" class="btn btn-success">Сохранить изменения</button>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+

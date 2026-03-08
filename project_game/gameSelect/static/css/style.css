@@ -1,0 +1,80 @@
+body{
+    background: #210F3D;
+}
+
+a{
+    text-decoration: none !important;
+}
+
+.dropdown-menu{
+    background: black !important;
+}
+
+.navbar{
+    background: #5F3899 !important;
+}
+
+.comment_add{
+    gap: 15px;
+    position: relative;
+}
+
+.comment_form textarea{
+    height: 40px;
+    background: black !important;
+    color: white;
+    border: none;
+    border-bottom: 1px solid white;
+}
+
+.comment_form button{
+    right: 0;
+    position: absolute;
+}
+
+.form-control:focus{
+    background: black !important;
+    color: white !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-bottom: 1px solid white !important;
+}
+
+.card-body{
+    background: black !important;
+}
+
+.form-control{
+    background-color: black;
+}
+
+.btn-action{
+    background: black !important;
+    color: white;
+}
+
+.btn-action:hover{
+    background: black !important;
+    color: white;
+}
+
+.dropdown-menu{
+    background: black !important;
+    color: white;
+}
+
+.dropdown-menu{
+    background: #505050 !important;
+    color: white;
+}
+
+.profile-wrapper{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.profile{
+    align-items: center;
+}
+

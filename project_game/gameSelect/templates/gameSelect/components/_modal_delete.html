@@ -1,0 +1,18 @@
+<!-- Кнопка-триггер модального окна -->
+
+<!-- Модальное окно -->
+<div class="modal fade" id="commentDelete_{{ comment.pk }}" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content bg-dark text-light">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Вы уверены что хотите удалить комментарий?</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Отменить</button>
+        <a href="{% url 'comment_delete' comment.pk %}" type="button" class="btn btn-danger">Да, удалить</a>
+      </div>
+    </div>
+  </div>
+</div>

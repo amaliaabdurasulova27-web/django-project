@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block main %}
+
+<div class="profile-wrapper">
+
+<div class="profile d-flex gap-5">
+    <img src="{{ profile.get_photo }}" alt="" class="rounded-circle" width="200" height="200">
+
+    <div class="profile-info text-light">
+        <h4>{{ profile.user.username }}</h4>
+        <p>Имя: {{ profile.user.first_name }}</p>
+        <p>Фамилия: {{ profile.user.last_name }}</p>
+        <p>Почта: {{ profile.user.email }}</p>
+        <p>О себе: {% if profile.about %} {{ profile.about }} {% else %} Отсутствует {% endif %}</p>
+        <div class="change d-flex gap-3 mt-3">
+            {% include 'gameSelect/components/_change_user_data.html' %}
+            {% include 'gameSelect/components/_change_password.html' %}
+        </div>
+    </div>
+</div>
+
+<div class="profile-contents mt-5 text-light">
+
+</div>
+
+</div>
+
+{% endblock main %}
+
+
+
+
+
+
+
